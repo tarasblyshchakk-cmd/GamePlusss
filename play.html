@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Адаптація під телефони -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Назва вкладки браузера -->
+    <title>Gaming World</title>
+
+    <style>
+
+        /* Стилі для всієї сторінки */
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:black;
+            color:white;
+            text-align:center;
+        }
+
+        /* Верхній блок сайту */
+        .hero{
+            padding:80px 20px;
+            background:linear-gradient(45deg,#000,#1e1e1e,#4b0082);
+        }
+
+        /* Головний заголовок */
+        .title{
+            font-size:60px;
+            color:gold;
+        }
+
+        /* Текст під заголовком */
+        .subtitle{
+            font-size:24px;
+            color:#ddd;
+        }
+
+        /* Контейнер для карток */
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+    margin-top:40px;
+        }
+
+        /* Картка гри */
+        .card{
+            width:250px;
+            background:#1f1f1f;
+            border-radius:15px;
+            padding:20px;
+            transition:0.4s;
+        }
+
+        /* Ефект при наведенні */
+        .card:hover{
+            transform:scale(1.05);
+            background:#333;
+        }
+
+        /* Заголовок картки */
+        .card h3{
+            color:orange;
+        }
+
+        /* Кнопка */
+        .btn{
+            display:inline-block;
+            margin-top:40px;
+            padding:15px 40px;
+            background:red;
+            color:white;
+            text-decoration:none;
+            border-radius:10px;
+            font-size:24px;
+            transition:0.3s;
+        }
+
+        /* Hover ефект кнопки */
+        .btn:hover{
+            background:orange;
+        }
+
+        /* Нижня частина сайту */
+        footer{
+            margin-top:60px;
+            padding:20px;
+            background:#111;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Головний блок сайту -->
+    <div class="hero">
+
+        <!-- Заголовок -->
+        <h1 class="title">
+            🎮 Gaming World
+        </h1>
+
+        <!-- Опис сайту -->
+        <p class="subtitle">
+            Найкращі новинки ігор, трейлери та новини зі світу геймінгу
+        </p>
+
+        <!-- Кнопка переходу на сайт з іграми -->
+        <a class="btn" href="https://store.steampowered.com/" target="_blank">
+            Перейти до ігор
+        </a>
+
+    </div>
+
+    <!-- Блок з картками -->
+    <div class="cards">
+
+        <!-- Картка 1 -->
+        <div class="card">
+            <h3>Minecraft</h3>
+            <p>
+                Будуй власний світ та виживай разом з друзями.
+            </p>
+        </div>
+
+        <!-- Картка 2 -->
+        <div class="card">
+            <h3>Counter-Strike 2</h3>
+            <p>
+                Популярний онлайн-шутер для командної гри.
+            </p>
+        </div>
+
+        <!-- Картка 3 -->
+        <div class="card">
+            <h3>Cyberpunk 2077</h3>
+            <p>
+                Досліджуй футуристичне місто майбутнього.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Підвал сайту -->
+    <footer>
+
+        <!-- Інформація про автора -->
+        <p>
+            Сайт створив студент курсу Web Design 🚀
+        </p>
+
+    </footer>
+
+</body>
+</html>
